@@ -40,3 +40,8 @@ No dia 05/07 (terça-feira) o grupo conversou com professor a respeito do que é
 ### 5 - [Issue #12 - Criar seeders para cada backend](https://github.com/DITGO/2021-2-SiGeD-Doc/issues/12)
 **Responsáveis**: Carlos, Giovanna, Henrique
 **Descrição**: Criar um script que realize o 'popula' dos micro serviços para utilização da plataforma.
+
+## Versionamento
+| Versão | Data  | Descrição                                    | Responsáveis    |
+| :-----:| :---: | :------------------------------------------- | :-------------- |
+|   1.0  | 07/07 | Adição do plano de issues para Sprint 0 \| 1 | Philipe Serafim |
