@@ -32,7 +32,7 @@ A arquitetura de micro serviços foi escolhida visando a escalabilidade do produ
 
 ## Cronograma
 
-07/07 - [Sprint 0|1](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/wiki/Sprint_0-1) 
+07/07 - [Sprint 0|1](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/wiki/Sprint-0%7C1) 
 
 21/07 - [Sprint 2]()
 
