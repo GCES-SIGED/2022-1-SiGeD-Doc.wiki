@@ -7,15 +7,20 @@ Devido ao atraso na seleção e distribuição dos membros em cada grupo, houve 
 
 ### 1 - Reunião com mantenedor
 **Responsáveis**: Todo o grupo
-No dia 01/07 (sexta-feira) foi realizada uma reunião com o mantenedor (Bruno) para que fossem alinhadas as expectativas no que diz respeito as entregas que serão realizadas. Em seguida, o grupo se reuniu para debater sobre a forma como as issues foram escritas.
+
+
+**Descrição**: No dia 01/07 (sexta-feira) foi realizada uma reunião com o mantenedor (Bruno) para que fossem alinhadas as expectativas no que diz respeito as entregas que serão realizadas. Em seguida, o grupo se reuniu para debater sobre a forma como as issues foram escritas.
 
 ### 2 - Alinhamento para primeira entrega
 **Responsáveis**: Todo o grupo
-No dia 05/07 (terça-feira) o grupo conversou com professor a respeito do que é esperado para o primeiro "show me the code" da disciplina, também foi informado que as issues detalhadas no repositório original do projeto encontram-se fora do padrão, dificultando o processo de priorização das task à serem realizadas.
+
+**Descrição**: No dia 05/07 (terça-feira) o grupo conversou com professor a respeito do que é esperado para o primeiro "show me the code" da disciplina, também foi informado que as issues detalhadas no repositório original do projeto encontram-se fora do padrão, dificultando o processo de priorização das task à serem realizadas.
 
 ### 3 - Criação do backlog (Plano de issues)
 **Responsáveis**: Denniel, Lívia, Pedro, Philipe e Rhuan
+
 **Descrição**: Foi criado um backlog genérico contendo as issues documentadas no repositório e a estimativa de desenvolvedores (de acordo com suas áreas de atuação) que serão alocados para realizar aquela tarefa. 
+
 **Dificuldades**: A forma como as issues foram especificadas dificultou a separação das atividades que devem ser realizadas ao longo da disciplina. Não existe distinção entre features e hotfixes, algumas issues contém tasks únicas com sua respectiva história de usuário enquanto outras possuem duas ou mais histórias de usuário.
 
 | Número | Nome                                                    | Membros            |
@@ -35,13 +40,16 @@ No dia 05/07 (terça-feira) o grupo conversou com professor a respeito do que é
 
 ### 4 - [Issue #11 - Criar script para subir e derrubar a aplicação completa](https://github.com/DITGO/2021-2-SiGeD-Doc/issues/11)
 **Responsáveis**: Victor, Isabella
+
 **Descrição**: Criar um script que realize o build, start e stop da aplicação.
 
 ### 5 - [Issue #12 - Criar seeders para cada backend](https://github.com/DITGO/2021-2-SiGeD-Doc/issues/12)
 **Responsáveis**: Carlos, Giovanna, Henrique
+
 **Descrição**: Criar um script que realize o 'popula' dos micro serviços para utilização da plataforma.
 
 ## Versionamento
 | Versão | Data  | Descrição                                    | Responsáveis    |
 | :-----:| :---: | :------------------------------------------- | :-------------- |
 |   1.0  | 07/07 | Adição do plano de issues para Sprint 0 \| 1 | Philipe Serafim |
+|   1.1  | 08/07 | Correção da estilização da wiki              | Philipe Serafim |
