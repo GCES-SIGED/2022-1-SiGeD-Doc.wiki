@@ -16,7 +16,7 @@ Nessa sprint foram iniciadas as atividades de implementação das issues contida
 
 
 ### [Criação dos filtros de paginação e nome no backend de Users #2](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/2)
-**Responsáveis**: Giovana, Henrique e Carlos
+**Responsáveis**: Giovanna, Henrique e Carlos
 
 **Descrição**: Refatorar função get users para receber filtros de paginação. Criada a partir da história de usuário: `Eu, como usuário, desejo que seja possível consultar em todo banco pelo nome do cliente para realizar filtro na lista de clientes.`
 
