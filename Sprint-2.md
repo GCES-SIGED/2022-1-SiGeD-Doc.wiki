@@ -10,7 +10,7 @@ Nessa sprint foram iniciadas as atividades de implementação das issues contida
 **Descrição**: Foi realizada uma reunião com o mantenedor, onde ele especificou a ordem na qual ele gostaria que as issues fossem realizadas. A partir desse desejo, o time iniciou a separação para os pareamentos, criação das tarefas e critérios necessários para cada issue.
 
 ### [Alterar tabela para ordenação #1](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/1)
-**Responsáveis**: Victor Gonçalves
+**Responsável**: Victor Gonçalves
 
 **Descrição**: Issue proveniente da história de usuário: `Eu, como usuário, desejo que seja possível classificar as colunas da listagem dos clientes por ordem crescente ou decrescente.`
 
@@ -21,7 +21,7 @@ Nessa sprint foram iniciadas as atividades de implementação das issues contida
 **Descrição**: Refatorar função get users para receber filtros de paginação. Criada a partir da história de usuário: `Eu, como usuário, desejo que seja possível consultar em todo banco pelo nome do cliente para realizar filtro na lista de clientes.`
 
 ### [Componente para usuário #3](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/3)
-**Responsáveis**: Isabela e Lívia
+**Responsáveis**: Isabella e Lívia
 
 **Descrição**: Criar componente para realizar a busca por usuário, incluindo a requisição para o micro serviço alvo. Criada a partir da história de usuário: `Eu, como usuário, desejo que seja possível consultar em todo banco pelo nome do cliente para realizar filtro na lista de clientes.`
 
