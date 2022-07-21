@@ -5,10 +5,9 @@ Nessa sprint foram iniciadas as atividades de implementação das issues contida
 
 ## Atividades Realizadas
 
-### 1 - Priorização e divisão de tarefas
-**Responsáveis**: Todo o grupo
+### Priorização e divisão de tarefas
 
-**Descrição**: Foi realizada uma reunião com o mantenedor, onde ele especificou a ordem na qual ele gostaria que as issues fossem realizadas. A partir desse desejo, o time iniciou a separação para os pareamentos e a criação das tarefas e critérios necessário para suas respectivas issues.
+**Descrição**: Foi realizada uma reunião com o mantenedor, onde ele especificou a ordem na qual ele gostaria que as issues fossem realizadas. A partir desse desejo, o time iniciou a separação para os pareamentos, criação das tarefas e critérios necessários para cada issue.
 
 ### [Alterar tabela para ordenação #1](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/1)
 **Responsáveis**: Victor Gonçalves
@@ -38,7 +37,7 @@ Nessa sprint foram iniciadas as atividades de implementação das issues contida
 **Descrição**: Corrigir bug relacionado à validação do campo CPF na criação de um Cliente. Criada a partir da história de usuário: `Eu, como usuário, desejo ter que seja feita a validação do CPF informado pelo usuário e que retorne a informação para que o usuário possa ter ciência que se trata de um CPF inválido, permitindo a correção.`
 
 ## Considerações finais
-
+A divisão e a quantidade de membros responsáveis por tarefa foi definida de acordo com a confiança e conhecimento dos membros com relação ao projeto e à algumas decisões tomadas durante a implementação do projeto.
 
 
 ## Versionamento
