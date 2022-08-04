@@ -52,7 +52,12 @@ Ao realizar os MRs na [sprint anterior](https://github.com/GCES-SIGED/2022-1-SiG
 ### [Frontend - Desativação de Cargos #14](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/14)
 **Responsável**: [Denniel William](https://github.com/Denniel-sudo)
 
-**Descrição**: Desativar lotação ao invés de excluí-la.
+**Descrição**: Desativar cargos ao invés de excluí-la.
+
+### [Backend - Ao não passar parâmetros endpoint de clients retornam apenas 10 elementos](https://github.com/DITGO/2021-2-SiGeD-Clients/pull/2)
+**Responsável**: [Carlos Eduardo Fiuza](https://github.com/CarlosFiuza)
+
+**Descrição**: Problema de mostrar somente 10 clientes no dropdown. (Por ter sido um problema impeditivo em produção foi priorizado a resolução por isso não possui uma issue associada ao invés disso tem o link do PR feito)
 
 ## Considerações finais
 Os critérios para divisão dos pareamentos foram variados, levando em consideração o tipo de esforço necessário para cada issue.
