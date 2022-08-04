@@ -9,9 +9,6 @@ Ao realizar os MRs na [sprint anterior](https://github.com/GCES-SIGED/2022-1-SiG
 
 **Descrição**: Como de costume, foi realizada a reunião com o mantenedor, onde ele especificou a ordem na qual ele gostaria que as issues fossem realizadas. A partir desse desejo, o time iniciou a separação para os pareamentos, criação das tarefas, critérios necessários para cada issue e priorizações para quitar as dívidas geradas na sprint anterior.
 
-### [Alterar tabela para ordenação #1](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/1)
-**Responsável**: [Victor Gonçalves](https://github.com/VictorJorgeFGA)
-
 **Descrição**: Configura endpoint para retornar a lista de clientes ordenadas em crescente ou decrescente.
 
 ### [Componente para usuário #3](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/3)
@@ -20,7 +17,7 @@ Ao realizar os MRs na [sprint anterior](https://github.com/GCES-SIGED/2022-1-SiG
 **Descrição**: Fazer a filtragem dos clientes de acordo com o valor inserido no campo de pesquisa
 
 ### [Backend - Desativação do Setor #8](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/8)
-**Responsável**: [Giovanna Borges Bottino](https://github.com/giovannabbottino)
+**Responsável**: [Giovanna Borges Bottino](https://github.com/giovannabbottino) e [Victor Gonçalves](https://github.com/VictorJorgeFGA)
 
 **Descrição**: Desativar setor ao invés de excluí-lo.
 
