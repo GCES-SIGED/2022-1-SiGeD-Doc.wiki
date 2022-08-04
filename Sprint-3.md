@@ -24,6 +24,11 @@ Ao realizar os MRs na [sprint anterior](https://github.com/GCES-SIGED/2022-1-SiG
 
 **Descrição**: Desativar setor ao invés de excluí-lo.
 
+### [Backend - Desativação de Cargos #9](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/9)
+**Responsável**: [Henrique Melo](https://github.com/HenriqueAmorim20)
+
+**Descrição**: Desativar cargo ao invés de excluí-lo.
+
 ### [Limite de caracteres para cadastro de usuário #10](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/10)
 **Responsável**: [Philipe Serafim](https://github.com/philipeserafim) e [Pedro Lima](https://github.com/PedroLimass)
 
@@ -41,6 +46,11 @@ Ao realizar os MRs na [sprint anterior](https://github.com/GCES-SIGED/2022-1-SiG
 
 ### [Backend- Desativação de Lotação #13](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/13)
 **Responsável**: [Isabella Costa](https://github.com/isabellacgmsa) e [Lívia Rodrigues](https://github.com/Liviarodrigues1)
+
+**Descrição**: Desativar lotação ao invés de excluí-la.
+
+### [Frontend - Desativação de Cargos #14](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/14)
+**Responsável**: [Denniel William](https://github.com/Denniel-sudo)
 
 **Descrição**: Desativar lotação ao invés de excluí-la.
 
