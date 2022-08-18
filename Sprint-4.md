@@ -11,7 +11,7 @@ A sprint em questão não foi planejada, pois não seguiu de acordo com o cronog
 
 [#6 - Desativação de Setor](https://github.com/DITGO/2021-2-SiGeD-Frontend/pull/6)
 
-[#5 - Desativar Categoria](https://github.com/DITGO/2021-2-SiGeD-Frontend/pull/5)
+[#5 - Desativar Característica](https://github.com/DITGO/2021-2-SiGeD-Frontend/pull/5)
 
 ### Clients
 
