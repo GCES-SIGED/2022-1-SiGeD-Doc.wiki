@@ -28,8 +28,11 @@ catch {
 ### Depois
 ```
 catch (error) {
-    return res.status(400).json({ error: error });
-  }
+    if (error.name == "CastError") {
+        return res.status(400).json({ err: "Invalid ID" });
+    }
+    return res.status(400).json({ err: error });
+}
 ```
 
 ## 3. 
@@ -90,9 +93,9 @@ module.exports = { validate };
 ### Depois
 #### Arquivo `validate.js` 
 ```
-const { newError, throwAggregateError } = require('..error');
+const { newError, throwAggregateError } = require('./error');
 
-function validateNameDescription(name, description){
+function validateNameDescription(name, description) {
   const errors = [];
   if (!name) {
     errors.push(newError('invalid name'));
@@ -102,10 +105,10 @@ function validateNameDescription(name, description){
     errors.push(newError('invalid description'));
   }
 
-  if (!errors.length){
+  if (errors.length) {
     throwAggregateError(errors, 'ValidationError');
   }
-  
+
 };
 
 module.exports = { validateNameDescription };
@@ -114,7 +117,7 @@ module.exports = { validateNameDescription };
 #### Arquivo `error.js`
 ```
 function newError(name) {
-    new Error(name);
+    return new Error(name);
 }
 
 function throwAggregateError(errors, message) {
