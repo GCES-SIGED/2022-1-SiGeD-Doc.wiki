@@ -19,8 +19,9 @@ Nessa sprint foram iniciadas as atividades de implementação das issues contida
 
 **Descrição**: Refatorar função get users para receber filtros de paginação. Criada a partir da história de usuário: `Eu, como usuário, desejo que seja possível consultar em todo banco pelo nome do cliente para realizar filtro na lista de clientes.`
 
-**ISSUS**: [DITGO/7](https://github.com/DITGO/2021-2-SiGeD-Doc/issues/7)
+**ISSUES**: [DITGO/7](https://github.com/DITGO/2021-2-SiGeD-Doc/issues/7)
 **PR**: [DITGO/1](https://github.com/DITGO/2021-2-SiGeD-Clients/pull/1)
+**MR**: [DITGO/1](https://github.com/DITGO/2021-2-SiGeD-Clients/pull/1)
 
 **Responsáveis**: Giovanna, Henrique e Carlos
 
