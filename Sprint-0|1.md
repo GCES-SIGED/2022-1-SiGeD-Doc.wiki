@@ -48,6 +48,30 @@ Devido ao atraso na seleção e distribuição dos membros em cada grupo, houve 
 
 **Descrição**: Criar um script que realize o 'popula' dos micro serviços para utilização da plataforma.
 
+**ISSUES**: [DITGO/12](https://github.com/DITGO/2021-2-SiGeD-Doc/issues/12)
+
+**PR**: [DITGO/1](https://github.com/DITGO/2021-2-SiGeD-Clients/pull/1)
+**MR**: [DITGO/1](https://github.com/DITGO/2021-2-SiGeD-Clients/pull/1)
+
+|Responsável| Qt de commit |
+|:-:|:--|
+| Giovanna | 2 |
+| Henrique | 2 |
+| Carlos | 1 |
+| Isabella | 1 |
+
+**PR**: [DITGO/2](https://github.com/DITGO/2021-2-SiGeD-Sectors/pull/2)
+**MR**: [DITGO/2](https://github.com/DITGO/2021-2-SiGeD-Sectors/pull/2)
+
+|Responsável| Qt de commit |
+|:-:|:--|
+| Giovanna | 2 |
+| Philipe | 1 |
+| Victor| 1 |
+| Carlos | 1 |
+| Isabella | 1 |
+| Henrique | 1 |
+
 ## Versionamento
 | Versão | Data  | Descrição                                    | Responsáveis    |
 | :-----:| :---: | :------------------------------------------- | :-------------- |
