@@ -19,6 +19,14 @@ A sprint em questão não foi planejada, pois não seguiu de acordo com o cronog
 
 [#4 - Desativação de Lotação](https://github.com/DITGO/2021-2-SiGeD-Clients/pull/4)
 
+[#3 - Bug-fix/ Desativação de setores](https://github.com/DITGO/2021-2-SiGeD-Sectors/pull/3)
+
+**Responsáveis**: Giovanna e Victor 
+
+|Responsável| Qt de commit |
+|:-:|:--|
+| Giovanna | 2 |
+| Denniel William | 2 |
 
 ## Versionamento
 | Versão | Data  | Descrição                                    | Responsáveis    |
