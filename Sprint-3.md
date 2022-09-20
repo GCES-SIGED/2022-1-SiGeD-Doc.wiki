@@ -19,6 +19,8 @@ Ao realizar os MRs na [sprint anterior](https://github.com/GCES-SIGED/2022-1-SiG
 ### [Backend - Desativação do Setor #8](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/8)
 **Responsável**: [Giovanna Borges Bottino](https://github.com/giovannabbottino) e [Victor Gonçalves](https://github.com/VictorJorgeFGA)
 
+**Descrição**: Desativar setor ao invés de excluí-lo.
+
 **ISSUES**: [DITGO/3](https://github.com/DITGO/2021-2-SiGeD-Doc/issues/3)
 **PR**: [DITGO/1](https://github.com/DITGO/2021-2-SiGeD-Sectors/pull/2)
 **MR**: [DITGO/1](https://github.com/DITGO/2021-2-SiGeD-Sectors/pull/2)
@@ -30,9 +32,6 @@ Ao realizar os MRs na [sprint anterior](https://github.com/GCES-SIGED/2022-1-SiG
 | Giovanna | 9 |
 | Victor | 2 |
 | Carlos | 1 |
-
-
-**Descrição**: Desativar setor ao invés de excluí-lo.
 
 ### [Backend - Desativação de Cargos #9](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/9)
 **Responsável**: [Henrique Melo](https://github.com/HenriqueAmorim20)
