@@ -1,4 +1,4 @@
- - [Home](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/wiki)
+ - [Wiki](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/wiki)
    - [Sprint 0|1](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/wiki/Sprint-0%7C1)
    - [Sprint 2](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/wiki/Sprint-2)
    - [Sprint 3](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/wiki/Sprint-3)
