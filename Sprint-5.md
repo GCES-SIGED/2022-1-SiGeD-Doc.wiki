@@ -270,3 +270,14 @@ Por fim foram feitas refatorações no geral para melhorar a legibilidade, além
     }
   },
 ```
+
+
+## [Pedro](https://github.com/GCES-SIGED/2022-1-SiGeD-Frontend/tree/improvement/clean-code-pedro)
+
+## [Philipe](https://github.com/GCES-SIGED/2022-1-SiGeD-Demands/tree/cleanconde-Philipe_Serafim)
+
+## [Denniel](https://github.com/GCES-SIGED/2022-1-SiGeD-Frontend/tree/clean-code/services)
+
+## [Carlos](https://github.com/GCES-SIGED/2022-1-SiGeD-Clients/tree/clean-code-carlos-fiuza)
+
+## [Victor](https://github.com/GCES-SIGED/2022-1-SiGeD-Clients/tree/clean-code/victor)
