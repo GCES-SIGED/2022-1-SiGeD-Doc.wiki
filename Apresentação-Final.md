@@ -94,7 +94,7 @@
 | Giovanna | 26 | 3 | 3 |
 | Philipe | 7 | 4 | 3 |
 | Pedro | 4 | 4 | 3 |
-| Henrique | 28 | 3 | 2 |
+| Henrique | 28 | 3 | 3 |
 | Livia | 3 | 3 | 3 |
 | Isabella | 3 | 4 | 2 |
 | Rhuan | 4 | 2 | 3 |
