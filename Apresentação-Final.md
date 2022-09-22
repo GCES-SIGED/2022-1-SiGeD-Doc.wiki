@@ -100,6 +100,7 @@
 | Rhuan | 4 |
 | Denniel | 13 |
 | Carlos | 21 |
+| Victor | 6 |
 
 
 
