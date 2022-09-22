@@ -44,8 +44,10 @@
 |[Problema ao alterar campo de cargo na atualização de usuário #11](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/11)| Pedro e Philipe | Concluído |
 |[Backend - Frontend - Desativação de Caracteristicas #12](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/12)|Carlos e Rhuan| Concluído |
 |[Backend- Desativação de Lotação #13](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/13)|Isabella e Lívia| Concluído |
-|[Frontend - Desativação de Cargos #14](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/14)|Carlos| Concluído |
+|[Frontend - Desativação de Cargos #14](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/14)| Denniel | Concluído |
+|[Frontend - Desativação de Setores #14](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/14)| Carlos | Concluído |
 |[Backend - Ao não passar parâmetros endpoint de clients retornam apenas 10 elementos](https://github.com/DITGO/2021-2-SiGeD-Clients/pull/2) |Carlos| Concluído |
+|[Frontend - Erro de listar elementos inativos nos setores](https://github.com/GCES-SIGED/2022-1-SiGeD-Frontend/pull/7) | Denniel | Concluído |
 
 ### PRs abertos
 |PR|Membros|Status|
@@ -59,6 +61,7 @@
 |[DITGO-Clients](https://github.com/DITGO/2021-2-SiGeD-Clients/pull/2)|Denniel e Carlos|Merged|
 
 ## Sprint 4
+
 ### PRs abertos
 |PR|Membros|Status|
 |:--|:-:|:-:|
