@@ -88,4 +88,18 @@
 
 [Victor](https://github.com/GCES-SIGED/2022-1-SiGeD-Clients/tree/clean-code/victor)
 
+## Commits
+| Membro | Quantidade de Commits |
+|:--|:-:|
+| Giovanna | 26 |
+| Philipe | 7 |
+| Pedro | 4 |
+| Henrique | 28 |
+| Livia | 3 |
+| Isabella | 3 |
+| Rhuan | 4 |
+| Denniel | 13 |
+| Carlos | 21 |
+
+
 
