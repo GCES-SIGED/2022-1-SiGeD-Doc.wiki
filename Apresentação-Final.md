@@ -21,7 +21,7 @@
 |[Alterar tabela para ordenação #1](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/1)|Victor| Concluído |
 |[Criação dos filtros de paginação e nome no backend de Users #2](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/2)|Henrique, Carlos e Giovanna|Concluído|
 |[Componente para usuário #3](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/3)|Isabella e Lívia|Concluído|
-|[Frontend - Grid de clientes #4](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/4)| Denniel e Rhuam |Concluído|
+|[Frontend - Grid de clientes #4](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/4)| Denniel e Rhuan |Concluído|
 |[Frontend - Problema no cadastro de clientes #5](https://github.com/GCES-SIGED/2022-1-SiGeD-Doc/issues/5)|Pedro e Philipe |Concluído|
 
 ### PRs abertos
